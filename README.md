@@ -4,7 +4,7 @@ C 語言寫作練習的程式碼收藏。
 
 ## 摘要
 
-本倉庫收錄 C 語言寫作練習的程式碼，分為 `C 寫作練習/` 與 `Coding/` 兩個資料夾：前者是依主題命名的練習程式，著重指標、記憶體、鏈結串列與排序演算法；後者是編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔與 ASCII 對照表。
+本倉庫收錄 C 語言寫作練習的程式碼，分為 `C 寫作練習/` 與 `Coding/` 兩個資料夾：前者是依主題命名的練習程式，著重指標、記憶體、鏈結串列與排序演算法；後者是編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔（[SourceForge 下載](https://sourceforge.net/projects/orwelldevcpp/files/Setup%20Releases/Dev-Cpp%205.11%20TDM-GCC%204.9.2%20Setup.exe/download)）與 ASCII 對照表。
 
 ## 關鍵字
 
@@ -12,7 +12,7 @@ C 語言；寫作練習；指標；鏈結串列；排序
 
 ## 背景
 
-兩個資料夾的用途不同：`C 寫作練習/` 的練習程式依主題命名，題目較進階，著重指標、記憶體、鏈結串列與排序演算法；`Coding/` 是編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔與 ASCII 對照表。
+兩個資料夾的用途不同：`C 寫作練習/` 的練習程式依主題命名，題目較進階，著重指標、記憶體、鏈結串列與排序演算法；`Coding/` 是編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔（[SourceForge 下載](https://sourceforge.net/projects/orwelldevcpp/files/Setup%20Releases/Dev-Cpp%205.11%20TDM-GCC%204.9.2%20Setup.exe/download)）與 ASCII 對照表。
 
 ## 內容
 
@@ -26,7 +26,7 @@ C-training/
 ## 兩個資料夾的差別
 
 - `C 寫作練習/`：依主題命名的練習程式，題目較進階，著重指標、記憶體、鏈結串列與排序演算法。
-- `Coding/`：編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔與 ASCII 對照表。
+- `Coding/`：編號 1 到 8 的入門練習，照順序從基礎語法、函數、字串控制寫到溢位字元範例，另外放了上課簡報、Dev-C++ 安裝檔（[SourceForge 下載](https://sourceforge.net/projects/orwelldevcpp/files/Setup%20Releases/Dev-Cpp%205.11%20TDM-GCC%204.9.2%20Setup.exe/download)）與 ASCII 對照表。
 
 ## 使用方式
 
@@ -73,7 +73,7 @@ mindmap
       字串
     教材
       上課簡報
-      Dev-C++ 安裝檔
+      Dev-C++ 安裝檔（SourceForge 下載）
       ASCII 對照表
     編譯工具
       gcc
